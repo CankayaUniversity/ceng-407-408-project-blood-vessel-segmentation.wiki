@@ -1,5 +1,5 @@
 
-**LITERATURE REVIEW**
+## **LITERATURE REVIEW**
 
 Aykut ER, Egeberk ÖZBERK  
 Computer Engineering, Çankaya University, Turkey  
@@ -10,13 +10,16 @@ c1411045@student.cankaya.edu.tr
 
 **Keywords**: Blood Vessel Segmentation - Texture Classiﬁcation - Gabor Filter - Gabor Energy, FCM clustering - Retinal Imaging - Diabetic retinopathy - Macular degeneration - Otsu's method - Thresholding - Image Matting - Fundus Image - ACS Algorithm - Hu Moment-Invariants.
 
-**Blood Vessel Segmentation with Image Processing**
+## **Blood Vessel Segmentation with Image Processing**  
+
+**1) Gabor Method**
 
 In 2007, Alauddin Bhuiyan, Baikunth Nath, Joselito Chua and Ramamohanarao Kotagiri proposed a texture based vessel segmentation method to overcome the problem that is the division of the entire vessel is not easy due to the changes in the constructions in the small vessels.  
 
 The proposed method is based on blood vessel segmentation and texture classification of vessels and non-vessels in color retinal images [3]. One of the reasons for developing this method is that the texture analysis performs well in determining the vessel and non-vessel parts of the images. Another reason is that the original images are contained in RCB color pixels and the addition of color to the texture analysis due to the color distributions in the images makes the process even easier. 3D RGB space does not contain colors that people can perceive [3]. So, uniform color spaces are used along with RGB color channels to find the textures.  
 
-Due to high contrast for texture analysis, E and Eλ in the Gaussian color space, L luminance in L*a* b color space, and green channel G in RGB color space are selected. Adaptive Histogram Equalization (AHE) method [4] is applied to these four color space images. For these color channels, a Gabor filter with twenty-four directions and three wavelengths is applied to determine the textures. After the texture clusters are analyzed and the texture image is formed, a feature vector is generated for each pixel in the texture image. These vectors are classified as a vessel or background part [3] using unsupervised FCM clustering algorithms [5-6]. The result of this algorithm is to create a 2D matrix and transform the cluster numbers to binary values to generate a segmented image. In general, the technique of method is shown in figure 1.  
+Due to high contrast for texture analysis, E and Eλ in the Gaussian color space, L luminance in L*a* b color space, and green channel G in RGB color space are selected. Adaptive Histogram Equalization (AHE) method [4] is applied to these four color space images. For these color channels, a Gabor filter with twenty-four directions and three wavelengths is applied to determine the textures. After the texture clusters are analyzed and the texture image is formed, a feature vector is generated for each pixel in the texture image. These vectors are classified as a vessel or background part [3] using unsupervised FCM clustering algorithms [5-6]. The result of this algorithm is to create a 2D matrix and transform the cluster numbers to binary values to generate a segmented image. In general, the technique of method is shown in figure 1. 
+ 
 ![](https://drive.google.com/uc?id=1DlDh4ZvUk-8a3mAcl5AM8f1QraartoIR)
  
 Figure 1 Vessel Segmentation Model  
@@ -64,7 +67,9 @@ In the formula, the base value m determines the fuzziness of cluster. The most c
 
 The values of this technique is calculated using the DRIVE [11] database. For performance evaluation, we detected the vessel center line in our output segmented images and hand labeled ground truth segmented (GT) images applying the morphological thinning operation. Since the vessel width in the GT images does not always coincide with the position of the vessel, the images in which the segmentation process is performed cannot be compared with the GT images. In their work, five skeletonized images are compared with GT images and they assume a maximum of two pixels in the images. In general, 84.37% sensitivity and 99.61% specificity were obtained. But they did not specify the accuracy rate in their work. So we do not know exactly about the performance of the work. According to their performance gives good results compared to other studies, like Hoover et al. [12] method.  
 
-In this method, vessel width and vessel bifurcation and crossover detection calculations are not carried out, so extra procession is performed on the images for these calculations, but those who develop this method continue to work on these problems.  
+In this method, vessel width and vessel bifurcation and crossover detection calculations are not carried out, so extra procession is performed on the images for these calculations, but those who develop this method continue to work on these problems.   
+
+**2) Ant Colony System Algorithm** 
 
 In 2013, another study related for vessel segmentation [13] has done Ahmed Hamza Asad, Ahmad Taher Azar, Mohamed Mostafa M. Fouad, Aboul Ella Hassanien. Their approach is mainly based on an algorithm called ant colony system and they've also used a modified version of their old heuristic function for improvement. Their proposed method consists of 4 steps:  
 
@@ -96,6 +101,8 @@ Proposed method needs to be improved as the accuracy they've achieved is not muc
 Figure 2  
 
 Database used in these experiments is the STARE [25] database. In the future, experiments should include the database DRIVE [11] and by focusing more on false positives reduction, performance in terms of specificity and accuracy should be improved in order to be competitive against state-of-the-art methods.  
+
+**3) Rician Denoise Algorithm & Thresholding**  
  
 In 2016, another study about blood vessel segmentation has been proposed by Kimmy Mehta and Navpreet Kaur from Punjabi University. They obtained background image with morphological operations and performed the segmentation using thresholding method. The working principle of this method is shown in figure 3.  
 
@@ -126,6 +133,8 @@ From these formulas, True Positive (TP) represents correctly classified vessel p
 The average accuracy for the DRIVE database is 94.35%, the average specificity is 98.13% and the sensitivity is 68.15%. The average accuracy for the STARE database is 94.49%, the average specificity is 72.12% and the sensitivity is 97.01%.  
 
 This method performed better when compared to previous years' work and gave similar results. This simplicity, robustness, rapid implementation and effectiveness of this algorithm can be suitable method for pre-screening systems for early detection.  
+
+**4) Image Matting Technique** 
 
 In 2017, another study related for vessel segmentation has done by Zhun Fan, Jiewei Lu, Wenji Li, Caimin Wei, Han Huang, Xinye Cai and Xinjian Chen.  They actually come up with a different technique so called image matting and their proposed method is called hierarchical image matting model. They argued that image matting has never been used to segment blood vessels [26].  
  
@@ -165,7 +174,7 @@ Their experiments show that their model is vastly competitive. Image matting mod
 
 
 
-**References**
+## **References**
 1.	Roychowdhury, S., Koozekanani, D.D., Parhi, K.K.: Blood vessel segmentation of fundus images by major vessel extraction and sub-image classiﬁcation. IEEE J. Biomed. Health Inform. 99 (2014).  doi:10.1109/JBHI.2014.2335617.
 2.	M. M. Fraz, P. Remagnino, A. Hoppe, B. Uyyanonvara, A. R. Rudnicka, C. G. Owen, and S. A. Barman, “Blood vessel segmentation methodologies in retinal images–a survey,” Computer Methods and Programs In Biomedicine, vol. 108, no. 1, pp. 407–433, 2012.
 3.	Bhuiyan, A., Nath, B., Chua, J., & Kotagiri, R. (2007). Blood Vessel Segmentation from Color Retinal Images using Unsupervised Texture Classification. 2007 IEEE International Conference on Image Processing. doi:10.1109/icip.2007.4379880.
