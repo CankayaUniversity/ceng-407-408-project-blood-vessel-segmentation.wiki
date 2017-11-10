@@ -8,11 +8,11 @@ c1411045@student.cankaya.edu.tr
 
 **Abstract** - With the advances in the computer world, our image processing techniques, our algorithms and our methods became much more efficient and precise. For this reason image processing is now included in almost every field of work including medical devices and their software.  One of the branches where image processing meets medical computer science is the blood vessel segmentation. Segmentations with high accuracy allow a better look at the vessels of the retinal images therefore even a faster diagnosis for eye diseases such as macular degeneration or diabetic retinopathy, which is now the leading cause for blindness at mid ages [1]. The segmentation of retinal blood vessels has been a heavily researched area in recent years [2] and they achieve different results in terms of accuracy, precision and sensitivity. They consist of different algorithms, methods, techniques and some even merged different algorithms into a single hybrid method. Several studies for retinal vessel segmentation have been introduced and some of these studies are described below. 
 
-**Keywords**: Blood Vessel Segmentation - Texture Classiﬁcation - Gabor Filter - Gabor Energy, FCM clustering - Retinal Imaging - Diabetic retinopathy - Macular degeneration - Otsu's method - Thresholding - Image Matting - Fundus Image - ACS Algorithm - Hu Moment-Invariants.
+**Keywords**: Blood Vessel Segmentation - Texture Classiﬁcation - Gabor Filter - Gabor Energy - FCM clustering - Retinal Imaging - Diabetic retinopathy - Macular degeneration - Otsu's method - Thresholding - Image Matting - Fundus Image - ACS Algorithm - Hu Moment-Invariants.
 
 ## **Blood Vessel Segmentation with Image Processing**  
 
-**1) Gabor Method**
+**1) Gabor Filter Method**
 
 In 2007, Alauddin Bhuiyan, Baikunth Nath, Joselito Chua and Ramamohanarao Kotagiri proposed a texture based vessel segmentation method to overcome the problem that is the division of the entire vessel is not easy due to the changes in the constructions in the small vessels.  
 
