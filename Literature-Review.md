@@ -140,8 +140,7 @@ In 2017, another study related for vessel segmentation has done by Zhun Fan, Jie
  
 Image matting aims to extract the foreground of the image accurately. More specifically, modeling the input image as a linear combination of background and foreground images, producing this equation:  
 
-I (z) = αzF(z) + (1 − αz)B(z)  
-(11)
+I (z) = αzF(z) + (1 − αz)B(z)   (11)
 
 Where αz value called as the alpha matte indicates it is the opacity of the foreground image, and ranges between 0 and 1. As can be understood from this equation, if αz is forced to be either 0 or 1, the matting problem becomes the segmentation problem because we do not know which pixels belong to the foreground image and which pixels belong to the background image. Proposed method deals with this situation in an efficient way.  
 
