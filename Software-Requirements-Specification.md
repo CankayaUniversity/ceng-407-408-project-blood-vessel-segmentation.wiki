@@ -17,7 +17,7 @@
 	
 1.5 Overview of the Document  
 	
-## 2. [OVERALL DESCRIPTIOM](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#2-overall-description-1)   
+## 2. [OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#2-overall-description-1)   
 	
 2.1 Product Perspective	  
 
