@@ -18,13 +18,13 @@ In 2007, Alauddin Bhuiyan, Baikunth Nath, Joselito Chua and Ramamohanarao Kotagi
 
 The proposed method is based on blood vessel segmentation and texture classification of vessels and non-vessels in color retinal images [3]. One of the reasons for developing this method is that the texture analysis performs well in determining the vessel and non-vessel parts of the images. Another reason is that the original images are contained in RCB color pixels and the addition of color to the texture analysis due to the color distributions in the images makes the process even easier. 3D RGB space does not contain colors that people can perceive [3]. So, uniform color spaces are used along with RGB color channels to find the textures.  
 
-Due to high contrast for texture analysis, E and Eλ in the Gaussian color space, L luminance in L*a* b color space, and green channel G in RGB color space are selected. Adaptive Histogram Equalization (AHE) method [4] is applied to these four color space images. For these color channels, a Gabor filter with twenty-four directions and three wavelengths is applied to determine the textures. After the texture clusters are analyzed and the texture image is formed, a feature vector is generated for each pixel in the texture image. These vectors are classified as a vessel or background part [3] using unsupervised FCM clustering algorithms [5-6]. The result of this algorithm is to create a 2D matrix and transform the cluster numbers to binary values to generate a segmented image. In general, the technique of method is shown in figure 1. 
+Due to high contrast for texture analysis, E and Eλ in the Gaussian color space, L luminance in L* a* b color space, and green channel G in RGB color space are selected. Adaptive Histogram Equalization (AHE) method [4] is applied to these four color space images. For these color channels, a Gabor filter with twenty-four directions and three wavelengths is applied to determine the textures. After the texture clusters are analyzed and the texture image is formed, a feature vector is generated for each pixel in the texture image. These vectors are classified as a vessel or background part [3] using unsupervised FCM clustering algorithms [5-6]. The result of this algorithm is to create a 2D matrix and transform the cluster numbers to binary values to generate a segmented image. In general, the technique of method is shown in figure 1. 
  
 ![](https://drive.google.com/uc?id=1DlDh4ZvUk-8a3mAcl5AM8f1QraartoIR)
  
 Figure 1 Vessel Segmentation Model  
 
-Generally, the image data is produced is RGB and the L*a*b* definition is based on a system known as CIE XYZ space (ITU-Rec 709) [3]. This space is produced in RGB [7] and XYZ is defined as:  
+Generally, the image data is produced is RGB and the L* a* b* definition is based on a system known as CIE XYZ space (ITU-Rec 709) [3]. This space is produced in RGB [7] and XYZ is defined as:  
  
 X = 0 .412453R + 0 .357580G + 0 .180423B  
 Y = 0 .212671R + 0 .715160G + 0 .072169B  
