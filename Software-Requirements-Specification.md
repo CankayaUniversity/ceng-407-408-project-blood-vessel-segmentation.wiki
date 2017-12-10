@@ -29,7 +29,7 @@
 	
 2.5 Assumptions  
 	
-## 3. [REQUIREMENTS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#3-requirements)  
+## 3. [REQUIREMENTS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#3-requirements-1)  
 	
 3.1 Specific Requirements  
  	
