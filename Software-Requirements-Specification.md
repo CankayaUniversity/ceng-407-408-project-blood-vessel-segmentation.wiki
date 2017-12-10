@@ -5,69 +5,69 @@
 [LIST OF TABLES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#list-of-tables)  
 ## 1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#1-introduction-1)  
 	
-1.1 Purpose  
+**1.1** Purpose  
 	
-1.2 Scope of Project  
+**1.2** Scope of Project  
 	
-1.2.1 Benefits  
+**1.2.1** Benefits  
 	
-1.3 Glossary  
+**1.3** Glossary  
 	
-1.4 References  
+**1.4** References  
 	
-1.5 Overview of the Document  
+**1.5** Overview of the Document  
 	
 ## 2. [OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#2-overall-description-1)   
 	
-2.1 Product Perspective	  
+**2.1** Product Perspective	  
 
-2.3 User Characteristics  
+**2.3** User Characteristics  
 	
-2.3 Constraints  
+**2.3** Constraints  
 	
-2.4 Risks  
+**2.4** Risks  
 	
-2.5 Assumptions  
+**2.5** Assumptions  
 	
 ## 3. [REQUIREMENTS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#3-requirements-1)  
 	
-3.1 Specific Requirements  
+**3.1** Specific Requirements  
  	
-3.1.1 System Interfaces  
+**3.1.1** System Interfaces  
 	
-3.1.2 Hardware Interfaces  
+**3.1.2** Hardware Interfaces  
 	
-3.1.3 Software Interfaces  
+**3.1.3** Software Interfaces  
 	
-3.1.4 Communications Interfaces  
+**3.1.4** Communications Interfaces  
 	
-3.2 Functional Requirements  
+**3.2** Functional Requirements  
 	
-3.3 Non-Functional Requirements  
+**3.3** Non-Functional Requirements  
 	
-3.3.1 Performance  
+**3.3.1** Performance  
 	
-3.3.2 Usability  
+**3.3.2** Usability  
 	
 ## 4. [UML ANALYSIS MODEL](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#4-uml-analysis-model-1)  
  	
-4.1 Use Cases  
+**4.1** Use Cases  
 	
-4.1.1 Actors  
+**4.1.1** Actors  
 	
-4.1.2 Stakeholders  
+**4.1.2** Stakeholders  
 	
-4.1.3 Use Case Diagram  
+**4.1.3** Use Case Diagram  
 	
-4.1.3.1 Brief Description of Use Case Diagram  
+**4.1.3.1** Brief Description of Use Case Diagram  
 	
-4.1.4 Use Case Descriptions  
+**4.1.4** Use Case Descriptions  
 	
-4.2 Activity Diagrams  
+**4.2** Activity Diagrams  
 	
-4.2.1 Class Descriptions  
+**4.2.1** Class Descriptions  
 	
-4.3 State chart Diagrams  
+**4.3** State chart Diagrams  
 	
 
 
