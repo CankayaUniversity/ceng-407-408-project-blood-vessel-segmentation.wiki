@@ -49,7 +49,7 @@
 	
 3.3.2 Usability  
 	
-## 4. [UML ANALYSIS MODEL](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#4-uml-analysis-model)  
+## 4. [UML ANALYSIS MODEL](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#4-uml-analysis-model-1)  
  	
 4.1 Use Cases  
 	
