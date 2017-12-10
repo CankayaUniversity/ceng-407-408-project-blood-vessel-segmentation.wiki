@@ -26,8 +26,11 @@ Figure 1 Vessel Segmentation Model
 
 Generally, the image data is produced is RGB and the L*a*b* definition is based on a system known as CIE XYZ space (ITU-Rec 709) [3]. This space is produced in RGB [7] and XYZ is defined as:  
  
-X =0 .412453R +0 .357580G +0 .180423B                                                                                                                        Y =0 .212671R +0 .715160G +0 .072169B                                                                                                                  Z =0 .019334R +0 .119193G +0 .950227B
-The L*a*b* color space is defined as follows: 
+X = 0 .412453R + 0 .357580G + 0 .180423B  
+Y = 0 .212671R + 0 .715160G + 0 .072169B  
+Z = 0 .019334R + 0 .119193G + 0 .950227B  
+
+The L* a* b* color space is defined as follows: 
  
 L∗ = 116𝑓(Y/Yn)−16  
 a∗ = 500[𝑓(X/Xn)−𝑓(Y/Yn)]  (1)  
