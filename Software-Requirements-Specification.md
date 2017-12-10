@@ -1,9 +1,9 @@
 # Table of Contents
 
-LIST OF FIGURES  
+[LIST OF FIGURES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification/_edit#list-of-figures)  
 	
-LIST OF TABLES	
-1. INTRODUCTION  
+[LIST OF TABLES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification/_edit#list-of-tables)	
+1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#1-introduction)  
 	
 1.1 Purpose  
 	
@@ -17,7 +17,7 @@ LIST OF TABLES
 	
 1.5 Overview of the Document  
 	
-2. OVERALL DESCRIPTION   
+2. [OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#2-overall-description)   
 	
 2.1 Product Perspective	  
 
@@ -29,7 +29,7 @@ LIST OF TABLES
 	
 2.5 Assumptions  
 	
-3. REQUIREMENTS  
+3. [REQUIREMENTS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#3-requirements)  
 	
 3.1 Specific Requirements  
  	
@@ -49,7 +49,7 @@ LIST OF TABLES
 	
 3.3.2 Usability  
 	
-4. UML ANALYSIS MODEL  
+4. [UML ANALYSIS MODEL](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#4-uml-analysis-model)  
  	
 4.1 Use Cases  
 	
