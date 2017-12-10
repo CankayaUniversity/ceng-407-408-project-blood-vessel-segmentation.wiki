@@ -29,8 +29,8 @@ Generally, the image data is produced is RGB and the L*a*b* definition is based 
 X =0 .412453R +0 .357580G +0 .180423B                                                                                                                        Y =0 .212671R +0 .715160G +0 .072169B                                                                                                                  Z =0 .019334R +0 .119193G +0 .950227B
 The L*a*b* color space is defined as follows: 
  
-L∗ = 116𝑓(Y/Yn)−16
-a∗ = 500[𝑓(X/Xn)−𝑓(Y/Yn)]    (1)
+L∗ = 116𝑓(Y/Yn)−16  
+a∗ = 500[𝑓(X/Xn)−𝑓(Y/Yn)]  (1)  
 b∗ = 200[𝑓(Y/Yn)]−𝑓(Z/Zn)
  
 Where f (q) = q1/3 if q<0.008856 otherwise f (q) = 7 .87+ 16/116. Xn, Yn and Zn represent a reference white as defined by a CIE standard illuminant [1]. This is obtained by setting R = G = B = 100 in formulas of X, Y, Z above, q ∈ {X/Xn, Y/Yn, Z/Zn} [3]. The first three components of Gaussian color model are calculated by the following formula, taking λ0 = and σλ = 55nm [8] and the Gaussian model is converted into RGB with these calculations.
@@ -45,8 +45,8 @@ A Gabor filter is produced from an image I(x,y), (x,y) ∈ Ω, where Ω is the s
  
 The following Gabor function is used to model the spatial summation properties of an image.  
 
-gξ,η,λ,Θ,φ(x,y) = exp(−x2+γ2y2 / 2σ2 )cos(2πx'/λ + φ) 
-x' =(x−ξ)cosΘ−(y−η)sinΘ                                    (4)
+gξ,η,λ,Θ,φ(x,y) = exp(−x2+γ2y2 / 2σ2 )cos(2πx'/λ + φ)  
+x' =(x−ξ)cosΘ−(y−η)sinΘ                                    (4)  
 y' =(x−ξ)cosΘ−(y−η)sinΘ
 
 Where x and y represent a light impulse position and ξ,η,σ,γ,λ,Θ,φ parameters. (ξ, η) pair represents a center of receptive field in the image. The standard derivation in Gaussian σ, determines the size of the receptive field and eccentricity of the receptive field ellipse is determined by the parameter γ called the spatial aspect ratio. This ratio is between 0.23<γ<0.92 and this value is taken as 0.5 in this work [3]. Where λ is the wavelength of the cosine factor and spatial frequency is calculated as 1/λ. The parameter Θ specifies the orientation of the normal to the parallel excitatory and inhibitory stripe zones [3]. Also, the parameter φ ∈ (−π, π), which is a phase offset argument of the harmonic factor cos(2πx'/λ + φ) [3], is the symmetric function of the main function and The result for values of 0 and π of this parameter is symmetric according to receptive field, and the result for values of −1/2π and 1/2π of this parameter is asymmetric according to receptive field. In all other cases the result is asymmetric. In this study, φ values are 0 and 1/2π.  
@@ -131,9 +131,9 @@ After these operations, the image of the segmentation process does not give suff
 
 The performance of the proposed algorithm is evaluated in two databases for automatic segmentation. Databases were DRIVE database [11] and the STARE database [25], which includes half of the number of images inside the DRIVE. The developed method is evaluated with sensitivity (SE), specificity (SP) and accuracy (ACC) metrics and these evaluation methods are calculated with the following formulas:  
 
-SE = TP / (TP + FN)
-SP = TN / (TN + FP)                       (10)
-ACC = (TP + TN) / (TP + FP + FN + TN)  
+SE = TP / (TP + FN)  
+SP = TN / (TN + FP)                       (10)  
+````ACC = (TP + TN) / (TP + FP + FN + TN)  
  
 From these formulas, True Positive (TP) represents correctly classified vessel pixels, False Positive (FP) represents non-vessel pixels incorrectly classified as vessel, False Negative (FN) represents vessel pixels incorrectly classified as non-vessel and True Negative (TN) represents correctly classified non-vessel pixels [22].  
  
