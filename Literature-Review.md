@@ -136,7 +136,7 @@ The performance of the proposed algorithm is evaluated in two databases for auto
 
 SE = TP / (TP + FN)  
 SP = TN / (TN + FP)                       (10)  
-````ACC = (TP + TN) / (TP + FP + FN + TN)  
+ACC = (TP + TN) / (TP + FP + FN + TN)  
  
 From these formulas, True Positive (TP) represents correctly classified vessel pixels, False Positive (FP) represents non-vessel pixels incorrectly classified as vessel, False Negative (FN) represents vessel pixels incorrectly classified as non-vessel and True Negative (TN) represents correctly classified non-vessel pixels [22].  
  
@@ -169,20 +169,6 @@ For the purpose of handling pixels at the unknown regions, they've implemented a
 Second step is hierarchical update where new labels (V or B) are assigned to each pixel in each hierarchical set member by checking whether it is a background pixel or a vessel pixel. We already have a labeled pixel set consist of background and vessel pixels returned from the trimap generation process. We'll now use those sets for updating our unknown pixels in each hierarchy by calculating their correlations (function definition has given in the paper [26], equation 13) to its neighboring labeled pixels (9x9). After those calculations we chose the pixel with nearest correlation value and give the label of it to the unknown pixel (V or B). This method also has a post-processing method where they remove misclassified vessel regions in order to obtain highest accuracy value possible.  
 
 Their experiments show that their model is vastly competitive. Image matting model has been tested with three different databases, DRIVE [11], STARE [25] and CHASE_DB1, which includes 28 fundus images with large variety. Accuracy percentages they measured are %96, %95.7 and %95.1 for DRIVE, STARE and CHASE_DB1 respectively. They achieved fairly low computing time for such accuracy values.  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## **References**
 1.	Roychowdhury, S., Koozekanani, D.D., Parhi, K.K.: Blood vessel segmentation of fundus images by major vessel extraction and sub-image classiﬁcation. IEEE J. Biomed. Health Inform. 99 (2014).  doi:10.1109/JBHI.2014.2335617.
