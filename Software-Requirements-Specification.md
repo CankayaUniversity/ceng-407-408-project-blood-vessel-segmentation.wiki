@@ -164,28 +164,32 @@ Thanks to this software, the ophthalmologist can diagnose multiple patients in t
 | Obstruction  | Congestion resulting eye strokes.  |  
 | Stakeholder  | People with any interest in project’s outcome.  |  
 | Diagnose  | Identify the nature of the medical condition.  |  
+  
 **Table 1.3.1 Glossary of SRS**  
 
-### 1.4 References  
+### 1.4 Overview of the Document  
 
-[1] IEEE. “IEEE Std 830-1998 IEEE Recommended Practice for Software Requirements Specifications”. IEEE Computer Society. October 20, 1998.
-### 1.5 Overview of the Document  
+The rest of this paper is organized as follows:  
 
-In the remainder of this document, the specifications of actors and stakeholders and their interaction with the developed method are presented. It describes the definition and properties of the method and its application. The constraints and risks of this method are mentioned. Details of the requirements for developing this method are described.  
-
+Section 2 describes the definition, specification of the project and properties of the method and its application for users who use the system and read the document. The constraints and risks of this method are mentioned. Section 3 is mainly written for developers of this system and describes in technical terms the details of the requirements of this system. Section 4 describes the specifications of actors and stakeholders and their interactions with the developed method are presented. The functions used by the user in order to use the project software and the tasks of these functions are described.
+  
 ## 2. OVERALL DESCRIPTION  
 
 ### 2.1 Product Perspective  
 
-The software described in this SRS allows the exact location of the blood vessels in these images by looking at the angiogram images of the eye. If the system is generally software based, a hardware tool is needed to determine eye angiogram images. But the segmentation process is software based. The purpose of the proposed segmentation method is to increase the segmentation success rate obtained in previous studies. This system allows all blood vessels in the eye to be identified, including blood vessels not visible to the human eye. In this case, an expert of this topic about the vessels in the eye can easily interpret or treat. In addition, in future levels, looking at these segmented vessels, eye disease may be detected according to certain criteria.  
+The software described in this SRS allows the doctor mark congestions inside the veins by a specified geometrical shape and color in order to see them easily. After the software done its marking process, doctor can choose between two diagnosis option which are diagnose the disease himself/herself or letting the software to interpret the situation. Software will have pre-prepared results for certain values. Those result outputs are diagnostics collected from doctors prior to the development phase of the software. By selecting automatic diagnosis option, doctor can either accept the result or make changes on it. Either way, he/she accelerates the process of diagnosis.  
 
 ### 2.2 User Characteristics  
 
-Expectation from the participants should have knowledge about the topics and concepts related to computer science and medical science, and have information about previous work on segmentation.  
+Expectation from the users who read the document should have knowledge about the concepts related to image processing and in the eye area in medical science.  
+
+Expectation from the users who use the system should have knowledge about the topics and concepts related to medical science. That is, the user is expected to be an ophthalmologist.
+  
 
 ### 2.3 Constraints  
 
-There are no constraints. // To be thought later.  
+Type of the image to be processed is a constraint for this software. Image needs to be in DICOM standards as most of the medical images share this standard.
+This software is also constrained by the capacity of the storage of computer the software is running on as the software allows ophthalmologist to save results.
 
 ### 2.4 Risks  
 
