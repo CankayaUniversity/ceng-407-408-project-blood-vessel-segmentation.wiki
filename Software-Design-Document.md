@@ -36,7 +36,7 @@
 
 **2.4** System Operation	   
 
-## 3. [USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction) 	  
+## 3. [USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#3-use-case-realizations-1) 	  
 
 **3.1** Obstruction Detection System Project	   
 
