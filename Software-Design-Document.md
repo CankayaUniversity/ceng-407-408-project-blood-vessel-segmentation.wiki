@@ -1,8 +1,8 @@
 # Table of Contents
 
-LIST OF FIGURES	   
+[LIST OF FIGURES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#list-of-figures)   
 
-LIST OF TABLES	   
+[LIST OF TABLES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#list-of-figures)	   
 
 **1.** INTRODUCTION	   
 
