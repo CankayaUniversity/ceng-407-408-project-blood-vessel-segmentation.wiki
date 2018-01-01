@@ -226,27 +226,41 @@ Software presented in this SRS does not need any other software interface than t
 No internet connection is required to run this software thus there will not be any communication interfaces.  
 
 ### 3.2 Functional Requirements  
-| Requirements  | Descriptions |
-| ------------- | ------------- |
-| FR01  | User shall be able to upload fundus images to the software.  |
-| FR02  | User shall be able to change color and geometrical shape of the marks.  |  
-| FR03  | User shall be able to save processed image to specific location with specified name along with the results formatted in a .txt file.  |  
+*	User shall be able to upload fundus images to the software.  
+*	User shall be able to change color and geometrical shape of the marks.  
+*	User shall be able to save processed image to specific location with specified name along with the results formatted in a .txt file.  
 
-### 3.3 Non-Functional Requirements  
+### 3.3 Software System Attributes 
 
 ### 3.3.1 Performance  
-| Requirements  | Descriptions |
-| ------------- | ------------- |
+
 *	Segmentation process shall take no more than 5 minutes.  
 *	Accuracy percentage of the output image shall be higher than %60. 
- 
-### 3.3.2 Usability  
- | Requirements  | Descriptions |
-| ------------- | ------------- |
-| U01  | Software shall accept image formats of .jpg and .png  |
-| U02  | Software shall be able to maintain any size of image.  | 
+  
+### 3.3.2 Availability  
+  
+Users can use the system on computer environment. To be able to use the system on computer environment, the system is clicked and started by user.  
+   
+### 3.3.3 Security  
+  
+Because there is no critical information to be kept, there are no security constraints.  
+  
+### 3.3.4 Portability  
+  
+Because the system will be developed on computer environment, it can work only on computer.  
+  
+### 3.3.5 Usability  
 
-
+*	Software shall accept image formats of .jpg and .png   
+*	Software shall be able to maintain any size of image.  
+  
+### 3.3.6 Scalability  
+  
+There is no scalability requirement because the system has only one user.  
+  
+### 3.3.7 Ease of Use  
+  
+Since the developed system is a medical oriented project, it must be a doctor-friendly user interface and this interface should be simple and easy to use.  
 
 ## 4. UML ANALYSIS MODEL   
  
@@ -254,7 +268,7 @@ No internet connection is required to run this software thus there will not be a
 
 ### 4.1.1 Actor(s)  
 
-**User:** User is a person who uploads the images in the form necessary for segmentation of the system developed for blood vessel segmentation. User can perform any necessary operations according to the function of the button by selecting any of the accessible features or buttons in the system, such as segmenting the image or showing results obtained and recording these results.  
+**User:** User is a person who uploads the images in the form necessary for system developed for obstruction detection in vessel after vessel segmentation. User can perform any necessary operations according to the function of the button by selecting any of the accessible features or buttons in the system, such as detecting obstruction in vessels in the image or showing results obtained and recording these results.  
 
 ### 4.1.2 Stakeholder(s)  
 
@@ -279,66 +293,63 @@ The Doctor’s goals are;
 
 ### 4.1.3 Use Case Diagram  
 
-Figure 1 presents a use case diagram for the subject blood vessel segmentation system. The system shows the operations that end users can perform.  
+Figure 4.1.1 presents a use case diagram for the subject blood vessel segmentation system. The system shows the operations that end users can perform.  
 ![](https://drive.google.com/uc?id=1malBzgz5csM97AcA4eueOEbWFrSxaNyo)
  
-**Figure 1 Blood Vessel Segmentation System Use Case Diagram**
+**Figure 4.1.1 Blood Vessel Segmentation System Use Case Diagram**
 ### 4.1.3.1 Brief Description of Use Case Diagram  
 
-After opening the software, the process begins with the "Upload Photo" use case. This is the step where user uploads the image into the software to start segmentation process. After the image is loaded, user will start the segmentation process. Clicking the "Segment" button will trigger the segmentation method to start and generate couple of detailed images which are either binarized or normalized. The use case "Show Results" will now allow the user to see segmented image and its accuracy or specificity results. With the results the user can decide if the segmented image is useful for his/her diagnosis or not. "Save Results" use case allows user to save the output image to specific location.  
+After getting the software running, process simply begins with the "Upload Photo" use case. This use case allows user to upload a fundus image to be processed if its format is appropriate.  
+  
+In the "Click Find Congestion Button" use case, user wants to see if there is any congestion occurring inside patient's retinal vascular system. After the software marks all of the congestions, the all congestions marked by the system will be shown on the screen and these points must be confirmed by the doctor / user as there is congestion or not. After the doctor / user gives feedback to these points, doctor / user can now select between two diagnosis types, automatic or manual on the confirmed points. Automatic diagnosis is basically replaces the software with the doctor. Doctor shall now decide if suggested diagnosis is useful or not and select manual diagnosis if he/she thinks diagnose result is not useful or not correct. Either way, software will show number of congestions and possible risks.
+  
 
 ### 4.1.4 Use Case Descriptions  
-| Use Case  | Upload Photo |
+| Use Case  | Upload Image |
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal In Context  | Loading the image into the software to be processed.  |  
 | Preconditions  | None  | 
 | Trigger  | None  |
-| Scenario  | User selects an angiographic image that belongs to a patient and loads it into the software to be processed.  | 
-| Exceptions  | Wrong format or poor quality image is selected to load.  |  
+| Scenario  | User selects a fundus image that belongs to a patient and loads it into the software to be processed.  | 
+| Exceptions  | Wrong format or image with inappropriate size is selected to load.  |  
 
-**Table 1 Upload Photo Use Case Description**  
+**Table 4.1.1 Upload Image Use Case Description**  
 
-| Use Case  | Click Segment Button |
+| Use Case  | Click Find Congestion Button |
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal In Context  | Start segmentation process.  |  
-| Preconditions  | An angiographic image shall be loaded into the software.  | 
-| Trigger  | User clicking the "Segment" button.  |
-| Scenario  | User wants to see segmentation results.  | 
-| Exceptions  | None  |  
+| Goal In Context  | Starting the marking process and view results.  |  
+| Preconditions  | A fundus image shall be loaded into the software.  | 
+| Trigger  | User clicking the "Find Congestion" button.  |
+| Scenario  | User wants to see whether patient has congestion in his/her retinal vascular system or not.  | 
+| Exceptions  | Process failure because of poor quality image.  |  
   
 
-**Table 2 Click Segment Button Use Case Description**  
+**Table 4.1.2 Click Find Congestion Button Use Case Description**  
 
-| Use Case  | Show Results |
+| Use Case  | Customize Markings |
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal In Context  | Viewing the segmentation results such as accuracy and specificity.  |  
+| Goal In Context  | Enhancing visuality of the congestion spots.  |  
 | Preconditions  | None  | 
-| Trigger  | User clicking the "Show Results" button.  |
-| Scenario  | User wants to view results and diagnose the state of the patient.  | 
-| Exceptions  | Process failure due to poor quality of the image.  |  
+| Trigger  | User clicking either one of the "Change Shape" or "Change Color" buttons.  |
+| Scenario  | User wants to change color or the shape of the mark.  | 
+| Exceptions  | None.  |  
    
-**Table 3 Show Results Use Case Description**  
+**Table 4.1.3 Customize Markings Use Case Description**  
 
 | Use Case  | Save Results |
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal In Context  | Saving the output image.  |  
-| Preconditions  | Success of the segmentation process.  | 
-| Trigger  | User clicking the "Save" button.  |
+| Goal In Context  | Saving the output image and results.  |  
+| Preconditions  | Success of the marking process.  | 
+| Trigger  | User clicking the "Save Results" button.  |
 | Scenario  |User wants to save output image to diagnose later or for any achieving purpose.  | 
 | Exceptions  | Low memory to save output image on host computer.  |  
 
-**Table 4 Save Results Use Case Description**  
+**Table 4.1.4 Save Results Use Case Description**  
 
-## 4.2 Activity Diagrams  
-
-### 4.2.1 Class Descriptions  
-
-//To do  
-
-### 4.3 State Chart Diagrams  
+### 4.2 State Chart Diagrams  
 
 //To do
