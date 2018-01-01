@@ -353,3 +353,9 @@ In the "Click Find Congestion Button" use case, user wants to see if there is an
 ### 4.2 State Chart Diagrams  
 
 //To do
+  
+## 5. REFERENCES  
+  
+[1] IEEE. “IEEE Std 830-1998 IEEE Recommended Practice for Software Requirements Specifications”. IEEE Computer Society. October 20, 1998.  
+
+[2] Yang-Williams, K. (2002). Ophthalmic Photography: Retinal Photography, Angiography, and Electronic Imaging, 2nd ed.   Optometry and Vision Science, 79(8), 478. Doi: 10.1097/00006324-200208000-00008.
