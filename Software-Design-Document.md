@@ -60,7 +60,7 @@ LIST OF TABLES
 
 **3.2.1.5** Save Results Button	  
 
-## 4. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#4-references) 	  
+## 4. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#4-references-1) 	  
 
 
 
