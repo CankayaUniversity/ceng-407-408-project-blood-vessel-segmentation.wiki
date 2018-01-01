@@ -142,20 +142,29 @@ This document provides detailed information about the requirements of obstructio
   
 ### 1.1 Purpose  
 
-This document provides detailed information about the requirements of blood vessel segmentation software. It will explain the purpose and features of the proposed method, the working principles of this method and the general information about the difference of the proposed method from previous studies. This document is intended for both stakeholders and developers who are working on such work. 
+This project's main purpose is to find congestions inside vessels in eye angiographic images therefore, primary objective is to reduce the effort spent by the doctor to detect eye diseases.  
+ 
+The main motivation for the ophthalmologist to use this software is to allow the software to interpret the image much more quickly with immense accuracy and precision to reduce the time spent on a single patient so that the doctor can deal with more patients in the same time.
+ 
 ### 1.2 Scope of the Project  
 
-This project's main purpose is to segment blood vessels in eye angiographic images therefore, primary objective is to reduce the effort spent by the doctor to detect eye diseases. However, the area of use is not limited to medical field alone instead; proposed method can also be used to detect rivers in satellite images for military purposes or geologic analyses. Another application for this method is the crack detection in images including tunnels or concrete walls.  
+This software system will be an Obstruction Detection System for an ophthalmologist. This system will be designed to maximize the ophthalmologist’s productivity by providing tools to assist in automating the congestion detection process inside retinal vessels, which would otherwise have to be performed manually. By maximizing the ophthalmologist’s work efficiency and production the system will meet the ophthalmologist’s needs while remaining easy to understand and use. More specifically, the system is designed to automatically identify obstructions however, in case of any possible error, the ophthalmologist is also asked to provide a feedback about the congestion spots that system has already found.  
    
-### 1.2.1 Benefits
-The developed method provides the segmentation of the blood vessels in these images by looking at eye angiogram images to help the medical science. The purpose of this method is to prevent the occurrence of any problems in the vessels by determining the blood vessels that cannot be seen by the human eye through computer technology.  
+### 1.2.1 Benefits  
+
+Thanks to this software, the ophthalmologist can diagnose multiple patients in the time needed to diagnose a single patient. In addition, early and more accurate diagnosis will prevent the disease to advance any further thus, it may even save some from going blind.  
 
 ### 1.3 Glossary  
 | Term  | Definition |
 | ------------- | ------------- |
-| Angiogram Image  | The film or image of the blood vessels  |
-| Segmentation  | Division into separate parts or sections  |  
-| Feature Extraction  | Transformation of input data into a set of features. Features are distinctive properties of input patterns that help in differentiating between the categories of input patterns.  |
+| Fundus Image  | Fundus photographs are visual records which document the current ophthalmoscopic appearance of a patient's retina [2].  |
+| Ophthalmologist  | Doctor who specialized in eye and sight care.  |  
+| Fluorescein  | Chemical used for enhancing the brightness of the vessels.  |  
+| SRS  | Software requirements specification.  |  
+| Obstruction  | Congestion resulting eye strokes.  |  
+| Stakeholder  | People with any interest in project’s outcome.  |  
+| Diagnose  | Identify the nature of the medical condition.  |  
+**Table 1.3.1 Glossary of SRS**  
 
 ### 1.4 References  
 
