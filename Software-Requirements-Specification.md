@@ -47,15 +47,15 @@
 	
 **3.3.2** Availability  
   
-**3.3.1** Security  
+**3.3.3** Security  
   
-**3.3.2** Portability  
+**3.3.4** Portability  
   
-**3.3.1** Usability  
+**3.3.5** Usability  
 	
-**3.3.2** Scalability  
+**3.3.6** Scalability  
   
-**3.3.2** Ease of Use  
+**3.3.7** Ease of Use  
   
 ## 4. [UML ANALYSIS MODEL](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#4-uml-analysis-model-1)  
  	
@@ -100,17 +100,21 @@
 
 ## List of Figures  
 
-Figure 1. Blood Vessel Segmentation System Use Case Diagram	
+Figure 4.1.1. Obstruction Detection System Use Case Diagram  
+  
+Figure 4.2.1. Obstruction Detection State Chart Diagram  
 
 ## List of Tables  
+  
+Table 1.3.1 Glossary of SRS  
 
-Table 1. Upload Photo Use Case Description  
+Table 4.1.1. Upload Image Use Case Description  
 	
-Table 2. Click Segment Button Use Case Description  
+Table 4.1.2. Click Find Congestion Button Use Case Description  
 	
-Table 3. Show Results Use Case Description  
+Table 4.1.3. Customize Markings Use Case Description  
 	
-Table 4. Save Results Use Case Description  
+Table 4.1.4. Save Results Use Case Description  
 	
 
 
@@ -132,7 +136,10 @@ Table 4. Save Results Use Case Description
 
 
 
-## 1. INTRODUCTION
+## 1. INTRODUCTION  
+  
+This document provides detailed information about the requirements of obstructions detection system software. It will explain the purpose and features of the proposed method, the working principles of this method and the general information about the difference of the proposed method from previous studies. This document is intended for both stakeholders and developers who are working on such work.  
+  
 ### 1.1 Purpose  
 
 This document provides detailed information about the requirements of blood vessel segmentation software. It will explain the purpose and features of the proposed method, the working principles of this method and the general information about the difference of the proposed method from previous studies. This document is intended for both stakeholders and developers who are working on such work. 
