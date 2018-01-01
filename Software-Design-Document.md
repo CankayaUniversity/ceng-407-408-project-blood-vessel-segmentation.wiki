@@ -161,6 +161,7 @@ The target platform will be Microsoft Windows and development environment will b
 ### 2.3.1 Simulation Design Approach  
 
 ### 2.3.1.1 Class Diagram  
+![](https://drive.google.com/uc?id=1lncCAsr9-_wEYOJPWb94jZeJ69iw-Yom)  
 
  **Figure 2.3.1 Class Diagram of Obstruction Detection System**  
 
@@ -220,7 +221,8 @@ After user clicks save results button, system creates a package with user specif
 
 ### 3.1 Obstruction Detection System Project  
 
- 
+ ![](https://drive.google.com/uc?id=1yWhUJLaFyZRdRXu-MURRsi3WcAV6C9Wy)  
+
 **Figure 3.1.1 Project Components of Obstruction Detection System**  
 
 ### 3.1.1 Brief Description of Figure 3.1.1  
@@ -249,7 +251,8 @@ In this section of the document, buttons and layout of the main menu is presente
 The main menu is the interface that the user of the software will see when opening the program. The user can access all the main operations through this user-friendly interface. The upper part of the interface contains basic operations. The middle pane contains the image with a button that will trigger the main action "Find Congestion". Finally, the bottom of the interface is responsible for showing the results to the user.
 Main menu layout is shown below.  
 
- 
+ ![](https://drive.google.com/uc?id=1cNSidOf79yMv5EFM6To3D7NVSOPq0bzS)  
+
 **Figure 3.2.1 Main Menu Layout of the System**  
 
 
@@ -257,7 +260,8 @@ Main menu layout is shown below.
 
 The upload image button allows the user to upload the fundus image. This operation will not be completed unless the image format is appropriate to the software.  
 
- 
+ ![](https://drive.google.com/uc?id=1qu71klpeupEecYADSOSohBhwcmqz35sm)  
+
 **Figure 3.2.2 Upload Image Button**  
 
 
@@ -265,7 +269,8 @@ The upload image button allows the user to upload the fundus image. This operati
 
 The find congestion button allows the user to initiate the main operation. The operation will not start unless an image has already been loaded into the software. When the process is complete, the software will display the processed image, and in this image, the congestions will be marked like shown in below image, if any.  
 
- 
+ ![](https://drive.google.com/uc?id=1adgHA6FBREE-VB7xD-ZLzglh0EAdtLz0)  
+
 **Figure 3.2.3 Find Congestion Button**  
 
 
@@ -277,7 +282,8 @@ The general purpose of the button is to allow user to select the geometric shape
 
 The purpose of the button is to ask the user what geometrical shape he/she wants software to show the obstruction. Shapes include triangle, circle and square.  
 
- 
+ ![](https://drive.google.com/uc?id=1VE3p-G3ALu5K5yyHyxvP_14S39tCtw_B)  
+
 **Figure 3.2.4 Change Shape Button**  
 
 
@@ -285,7 +291,8 @@ The purpose of the button is to ask the user what geometrical shape he/she wants
 
 The purpose of the button is to ask the user what color for the shape he/she wants software to show the obstruction. Any RGB supported color will be selectable.   
 
- 
+ ![](https://drive.google.com/uc?id=1PzmAEB-55q4bkuSnPvMk-c1Lv9q40VIm)  
+
 **Figure 3.2.5 Change Color Button**  
 
 
@@ -293,12 +300,14 @@ The purpose of the button is to ask the user what color for the shape he/she wan
 
 The Save Results button allows user to save the results in a desired location and with a desired name after the image is processed.  
 
+ ![](https://drive.google.com/uc?id=1DwAEx6dPMqnHKrX9661nm_90xajacyUB)   
  
 **Figure 3.2.6 Save Results Button**  
 
 When the save process is performed, the software creates a folder including a text file in which the diagnostic and results are stored, and the processed image.  
 
- 
+ ![](https://drive.google.com/uc?id=1-1bj0YAI_fd8EQtQ4Y7mP5MVFbcezfY7)  
+
 **Figure 3.2.7 Results Folder**  
 
 
