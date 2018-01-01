@@ -102,7 +102,7 @@
 
 Figure 4.1.1. Obstruction Detection System Use Case Diagram  
   
-Figure 4.2.1. Obstruction Detection State Chart Diagram  
+Figure 4.2.1. Obstruction Detection System State Chart Diagram  
 
 ## List of Tables  
   
@@ -350,9 +350,11 @@ In the "Click Find Congestion Button" use case, user wants to see if there is an
 
 **Table 4.1.4 Save Results Use Case Description**  
 
-### 4.2 State Chart Diagrams  
+### 4.2 State Chart Diagram  
 
-//To do
+//To do  
+  
+**Table 4.2.1 Obstruction Detection System State Chart Diagram**  
   
 ## 5. REFERENCES  
   
