@@ -294,7 +294,7 @@ The Doctor’s goals are;
 ### 4.1.3 Use Case Diagram  
 
 Figure 4.1.1 presents a use case diagram for the subject blood vessel segmentation system. The system shows the operations that end users can perform.  
-![](https://drive.google.com/uc?id=1gPYpG2n1KAv2fLImGu_zazacLvK9Jl4b)
+![](https://drive.google.com/uc?id=18r2qGbmaqPIsNduKqn5S7WNBnTc2EVlS)
  
 **Figure 4.1.1 Blood Vessel Segmentation System Use Case Diagram**
 ### 4.1.3.1 Brief Description of Use Case Diagram  
@@ -352,7 +352,7 @@ In the "Click Find Congestion Button" use case, user wants to see if there is an
 
 ### 4.2 State Chart Diagram  
 
-//To do  
+![](https://drive.google.com/uc?id=1gPYpG2n1KAv2fLImGu_zazacLvK9Jl4b)  
   
 **Table 4.2.1 Obstruction Detection System State Chart Diagram**  
   
