@@ -16,7 +16,7 @@
 
 **1.** Motivation	   
 
-**2.** DESIGN OVERVIEW 	  
+## 2. [DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction)	  
 
 **2.1** Description of Problem	   
 
@@ -36,7 +36,7 @@
 
 **2.4** System Operation	   
 
-**3.** USE CASE REALIZATIONS 	  
+[USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction) 	  
 
 **3.1** Obstruction Detection System Project	   
 
