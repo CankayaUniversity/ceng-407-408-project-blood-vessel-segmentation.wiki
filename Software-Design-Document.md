@@ -16,7 +16,7 @@
 
 **1.** Motivation	   
 
-## 2. [DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction)	  
+## 2. [DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#2-design-overview-1)	  
 
 **2.1** Description of Problem	   
 
