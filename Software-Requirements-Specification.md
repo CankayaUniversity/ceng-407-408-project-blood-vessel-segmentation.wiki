@@ -188,53 +188,58 @@ Expectation from the users who use the system should have knowledge about the to
 
 ### 2.3 Constraints  
 
-Type of the image to be processed is a constraint for this software. Image needs to be in DICOM standards as most of the medical images share this standard.
+Type of the image to be processed is a constraint for this software. Image needs to be in DICOM standards as most of the medical images share this standard.  
+
 This software is also constrained by the capacity of the storage of computer the software is running on as the software allows ophthalmologist to save results.
 
 ### 2.4 Risks  
 
-In this project, low quality images or the images that belongs to the patients whose have advanced macular degeneration or diabetic retinopathy will be hard to perform segmentation since vast majority of the vessel view will be blocked by either leaked blood or noise. Therefore, output images will have poor accuracy thus it'll be much harder for the doctor to diagnose the disease.  
+While transferring the fundus image into the software, image quality may be reduced or can pick unwanted noise. Both will cause software to interpret the fundus image with poor accuracy. Software may mark spots without any congestion occurring or miss spots where the congestion actually exists.  
 
 ### 2.5 Assumptions   
 
-Images segmented by this project will have decently higher accuracy compared to other amateur methods and method used in this project can also be used to crack detection.  
+The accuracy and precision percentage of the software finding the congestion spots in the veins in fundus images will be in direct proportion to the quality of the photograph and also automatic diagnosis computed by this software will be generating outputs as similar as ones that the doctor himself/herself does.  
  
 ## 3. REQUIREMENTS  
 
 ### 3.1 Specific Requirements  
 
-### 3.1.1 System Interfaces  
+### 3.1.1 User Interfaces  
 
-To do
+The only UI shown in this project is the main form divided into sub parts which are:  
+*	Upper horizontal menu including file operations (upload/save).  
+*	Division where the pre or post processed image is shown.  
+*	Result division for output and diagnosis to be shown.  
+*	Toolbar to allow user to select marking shape and color of the congestion.  
+*	Checkbox to indicate whether diagnose operation will be automatic or manual.  
+
 ### 3.1.2 Hardware Interfaces  
 
-To do
+No hardware interfaces needed to run this software however, fundus camera is recommended and required for gathering retinal images with maximum quality thence software will run on its maximum efficiency.  
+
 ### 3.1.3 Software Interfaces  
 
-To do
-### 3.1.4 Communications Interfaces  
+Software presented in this SRS does not need any other software interface than the operating system itself.  
 
-To do
+### 3.1.4 Communications Interfaces  
+  
+No internet connection is required to run this software thus there will not be any communication interfaces.  
+
 ### 3.2 Functional Requirements  
 | Requirements  | Descriptions |
 | ------------- | ------------- |
-| FR01  | User shall be able to upload angiographic images to the software.  |
-| FR02  | User shall be able to change color scheme of the segmented vessel structure.  |  
-| FR03  | User shall be able to save segmented image to specific location under the same computer.  |  
-
-
+| FR01  | User shall be able to upload fundus images to the software.  |
+| FR02  | User shall be able to change color and geometrical shape of the marks.  |  
+| FR03  | User shall be able to save processed image to specific location with specified name along with the results formatted in a .txt file.  |  
 
 ### 3.3 Non-Functional Requirements  
 
 ### 3.3.1 Performance  
 | Requirements  | Descriptions |
 | ------------- | ------------- |
-| P01  | Segmentation process shall take no more than 5 minutes.  |
-| P02  | Accuracy percentage of the output image shall be higher than %60.  |  
+*	Segmentation process shall take no more than 5 minutes.  
+*	Accuracy percentage of the output image shall be higher than %60. 
  
-
-
-
 ### 3.3.2 Usability  
  | Requirements  | Descriptions |
 | ------------- | ------------- |
