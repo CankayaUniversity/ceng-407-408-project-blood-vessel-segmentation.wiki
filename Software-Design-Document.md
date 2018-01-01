@@ -12,9 +12,9 @@
 
 **1.3** Glossary	   
 
-**1.** Overview of the Document	   
+**1.4** Overview of the Document	   
 
-**1.** Motivation	   
+**1.5** Motivation	   
 
 ## 2. [DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#2-design-overview-1)	  
 
