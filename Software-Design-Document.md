@@ -4,7 +4,7 @@
 
 [LIST OF TABLES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#list-of-tables)	   
 
-## 1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction)	   
+## 1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction-1)	   
 
 **1.1** Purpose	   
 
@@ -36,7 +36,7 @@
 
 **2.4** System Operation	   
 
-[USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction) 	  
+## 3. [USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#1-introduction) 	  
 
 **3.1** Obstruction Detection System Project	   
 
