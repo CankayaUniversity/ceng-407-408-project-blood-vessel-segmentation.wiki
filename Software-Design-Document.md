@@ -2,7 +2,7 @@
 
 [LIST OF FIGURES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#list-of-figures)   
 
-[LIST OF TABLES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#list-of-figures)	   
+[LIST OF TABLES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#list-of-tables)	   
 
 **1.** INTRODUCTION	   
 
