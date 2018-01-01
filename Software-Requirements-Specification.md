@@ -294,7 +294,7 @@ The Doctor’s goals are;
 ### 4.1.3 Use Case Diagram  
 
 Figure 4.1.1 presents a use case diagram for the subject blood vessel segmentation system. The system shows the operations that end users can perform.  
-![](https://drive.google.com/uc?id=1malBzgz5csM97AcA4eueOEbWFrSxaNyo)
+![](https://drive.google.com/uc?id=1gPYpG2n1KAv2fLImGu_zazacLvK9Jl4b)
  
 **Figure 4.1.1 Blood Vessel Segmentation System Use Case Diagram**
 ### 4.1.3.1 Brief Description of Use Case Diagram  
