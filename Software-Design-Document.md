@@ -313,5 +313,22 @@ When the save process is performed, the software creates a folder including a te
 
 ## 4. REFERENCES  
 
-[1] Yang-Williams, K. (2002). Ophthalmic Photography: Retinal Photography, Angiography, and Electronic Imaging, 2nd ed. Optometry and Vision Science, 79(8), 478.             Doi: 10.1097/00006324-200208000-00008.
+1.	Yang-Williams, K. (2002). Ophthalmic Photography: Retinal Photography, Angiography, and Electronic Imaging, 2nd ed. Optometry and Vision Science, 79(8), 478. Doi: 10.1097/00006324-200208000-00008.  
+
+2.	B. Sujithkumar, and V. Singh, (2012) “Automatic Detection of Diabetic Retinopathy in Non-dilated RGB Retinal Fundus Images”, International Journal of Computer Applications, Vol. 47, No. 19, pp. 26-32.  
+
+3.	F. Zana, J. Klein, A multimodal registration algorithm of eye fundus images using vessels detection and Hough transform, IEEE Trans. Med. Imaging 18 (5) (1999) 419–429.  
+
+4.	S. Chaudhuri, S. Chatterjee, N. Katz, M. Nelson, M. Goldbaum, Detection of blood vessels in retinal images using two-dimensional matched filters, IEEE Trans. Med. Imaging 8 (3) (1989) 263–269.  
+
+5.	R. Nekovei, Y. Sun, Back-propagation network and its configuration for blood vessel detection in angiograms, IEEE Trans. Neural Networks 6 (1) (1995) 64–72.  
+
+6.	Júnior, S. B., & Welfer, D. (2013). Automatic Detection of Microaneurysms and Hemorrhages in Color Eye Fundus Images. International Journal of Computer Science and Information Technology, 5(5), 21-37. doi:10.5121/ijcsit.2013.5502.  
+
+7.	T. A. Ciulla, A. G. Amador, and B. Zinman, (2003) “Diabetic Retinopathy and Diabetic Macular Edema: Pathophysiology, screening, and novel therapies”, Diabetes Care, Vol. 26, No. 9, pp. 26532664.  
+
+8.	Y. Hatanaka, T. Nakagawa, Y. Hayashi, T. Hara, and H. Fujita, (2008) “Improvement of Automated Detection Method of Hemorrhages in Fundus Images”, Proceedings: 30th Annual International IEEE EMBS Conference, pp. 5429 - 5432.  
+
+9.	T. Kauppi, V. Kalesnykiene, J. K. Kamarainen, L. Lensu, I. Sorri, A. Raninen, R. Voutilainen , H. Uusitalo, H. Kalviainen, and J. Pietila, (2007), “DIARETDB1: diabetic retinopathy database and evaluation protocol,” Technical report, Faculty of Medicine, University of Kuopio, Finland.
+
 
