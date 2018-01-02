@@ -12,8 +12,10 @@
 **1.2.1** Benefits  
 	
 **1.3** Glossary  
-		
-**1.4** Overview of the Document  
+	  
+**1.4** References  
+  
+**1.5** Overview of the Document  
 	
 ## 2. [OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Requirements-Specification#2-overall-description-1)   
 	
@@ -166,8 +168,12 @@ Thanks to this software, the ophthalmologist can diagnose multiple patients in t
 | Diagnose  | Identify the nature of the medical condition.  |  
   
 **Table 1.3.1 Glossary of SRS**  
+  
+### 1.4 References  
+  
+[1] IEEE. “IEEE Std 830-1998 IEEE Recommended Practice for Software Requirements Specifications”. IEEE Computer Society. October 20, 1998.  
 
-### 1.4 Overview of the Document  
+### 1.5 Overview of the Document  
 
 The rest of this paper is organized as follows:  
 
@@ -358,6 +364,17 @@ In the "Click Find Congestion Button" use case, user wants to see if there is an
   
 ## 5. REFERENCES  
   
-[1] IEEE. “IEEE Std 830-1998 IEEE Recommended Practice for Software Requirements Specifications”. IEEE Computer Society. October 20, 1998.  
+1.	Bhuiyan, A., Nath, B., Chua, J., & Kotagiri, R. (2007). Blood Vessel Segmentation from Color Retinal Images using Unsupervised Texture Classification. 2007 IEEE International        Conference on Image Processing. doi:10.1109/icip.2007.4379880.  
 
-[2] Yang-Williams, K. (2002). Ophthalmic Photography: Retinal Photography, Angiography, and Electronic Imaging, 2nd ed.   Optometry and Vision Science, 79(8), 478. Doi: 10.1097/00006324-200208000-00008.
+2.	Yang-Williams, K. (2002). Ophthalmic Photography: Retinal Photography, Angiography, and Electronic Imaging, 2nd ed. Optometry and Vision Science, 79(8), 478. Doi: 10.1097/00006324-200208000-00008.  
+
+3.	Roychowdhury, S., Koozekanani, D.D., Parhi, K.K.: Blood vessel segmentation of fundus images by major vessel extraction and sub-image classiﬁcation. IEEE              J. Biomed. Health Inform. 99 (2014).  doi:10.1109/JBHI.2014.2335617.  
+
+4.	A. Hoover, V. Kouznetsova, and M. Goldbaum, “Locating blood vessels in retinal images by piece-wise threshold probing of a matched filter response,” IEEE Transactions on Medical Imaging, vol. 19(3), pp. 203–210, 2000.  
+
+5.	Ahmed. H. Asad, A. T. Azar, M. M. M. Fouad and A. E. Hassanien. (2013). An Improved Ant Colony System for Retinal Blood Vessel Segmentation. Computer Science and Information Systems: Proceedings of the Fedcsis. (pp. 199-205). Krakow: IEEE.  
+
+6.	Mehta K, and Kaur N.: “An Enhanced Segmentation Technique for Blood Vessel in   Retinal Images.”. International Journal of Computer Applications, vol. 150, no. 6, 2016, pp.  4–5., doi: 10.5120/ijca2016911548.  
+
+7.	Fan Z., Lu Z., Li W., Wei C., Huang H., Cai X., Chen X.: A Hierarchical Image Matting Model for Blood Vessel Segmentation in Fundus images, 2017.
+
