@@ -4,7 +4,8 @@
 * Literature Review  
 * Software Requirements Specification
 * Software Design Document
-* Website (see at https://aykut-er.github.io/)
+* Website (see at https://aykut-er.github.io/)  
+* [Project Plan] (https://docs.google.com/spreadsheets/d/1kJOmNYJofFFXbi9gotfkLZhBQBwGwg3NO11mQf3VygI/edit?usp=sharing)
 
 **# Authors**  
 Egeberk ÖZBERK - Aykut ER
