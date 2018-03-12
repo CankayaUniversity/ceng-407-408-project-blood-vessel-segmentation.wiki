@@ -222,6 +222,7 @@ The only UI shown in this project is the main form divided into sub parts which 
 ### 3.1.2 Hardware Interfaces  
 
 No hardware interfaces needed to run this software however, fundus camera is recommended and required for gathering retinal images with maximum quality thence software will run on its maximum efficiency.  
+The fundus camera is required to be Zeiss VISUCAM 500 or newer. 
 
 ### 3.1.3 Software Interfaces  
 
@@ -240,7 +241,7 @@ No internet connection is required to run this software thus there will not be a
 
 ### 3.3.1 Performance  
 
-*	Segmentation process shall take no more than 5 minutes.  
+*	Segmentation process shall take no more than 3 minutes.  
 *	Accuracy percentage of the output image shall be higher than %60. 
   
 ### 3.3.2 Availability  
