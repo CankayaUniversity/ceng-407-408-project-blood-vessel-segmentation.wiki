@@ -153,7 +153,7 @@ The length of time that doctors are able to deal with a patient is significantly
 
 ### 2.2 Technologies Used  
 
-This software will communicate with Matlab to run its image processing functions. Software itself will be developed with C# language. Software also requires a fundus camera to obtain high quality retinal images for best performance.
+This software will communicate with Matlab to run its image processing functions. Software itself will be developed with C# language. Software also requires a fundus camera to obtain high quality retinal images for best performance and this device is determined to be a Zeiss VISUCAM 500, capable of obtaining fundus images with resolution up to 5MP.
 The target platform will be Microsoft Windows and development environment will be Microsoft Visual Studio 2013. Functions and methods for processing fundus image will be implemented on Matlab 2016.  
 
 ### 2.3 Architecture Design  
