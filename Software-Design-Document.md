@@ -220,6 +220,22 @@ Figure 2.3.1 displays classes used in this system. GUI, master class here, is re
   
 Above Gantt chart shown in figure 2.3.2 represents our whole development plan of the project. Plan mostly includes testing since this project is medical software thus it needs to be flawless. This is the main reason that why every implementation steps has its own testing steps afterwards. Descriptions for the work packages and their assignees are presented in below table. We decided that we can obtain best results if we distribute the workload evenly. Some steps are made up of sub-steps and they can be distributed among us.  
   
+| Work Package  | Brief Description  | Assignee(s) |
+| ------------- | ------------- | ------------- |
+| Code Lookup and Research   | Research Searching new algorithms and techniques along with their compatibility to the rest of our project.  | Aykut Er & Egeberk Özberk   |  
+| Review of Codes   | Deciding the best algorithm after testing gathered source codes in terms of accuracy and sensitivity.  | Aykut Er & Egeberk Özberk  |  
+| Preparing Work Load Plan  | Arrangement of monthly and weekly distributions of work packages. Updating SDD and website accordingly.  | Aykut Er & Egeberk Özberk  |  
+| SRS and SDD Finalization  | Modification and updating of the SDD and SRS with respect to the changing needs and renewed design.  | Aykut Er & Egeberk Özberk  |  
+| Preparing Test Plan  | Writing down test cases in the Test Design Specifications document after designing and classifying them.  | Aykut Er & Egeberk Özberk  |  
+| Segmentation Algorithm Implementation  | Creating and implementing segmentation function to extract retinal vessel skeleton. Classifying vessels as artery and vein and generating a vessel map accordingly.  | Aykut Er & Egeberk Özberk  |  
+| Segmentation Accuracy Testing and Improvement  | Accuracy and computational time wise improvements until the main success rate of our algorithm reaches desired value.   | Aykut Er & Egeberk Özberk  | 
+| Testing and Maintenance  | Bug hunt for the segmentation function, testing the extreme cases and implementing exception handlers.  | Aykut Er & Egeberk Özberk  | 
+| Software Design  | Front end designing and functionality planning according to end user requirements.  | Aykut Er & Egeberk Özberk  | 
+| Implementing Functions For Retinal Emboli Detection  | Creating an Emboli detection application which will be combined with the segmentation function afterwards.  | Aykut Er & Egeberk Özberk  |  
+| Software Implementation and Testing  | Connecting the software with the image processing functions. Creating the software components and testing their functionality.  | Aykut Er & Egeberk Özberk  |  
+| Testing and Release  | Testing the main functionalities of the segmentation and emboli detection functions. Calculating the success/failure ratio. Bug fixes and necessary improvements over the software. Releasing the final product.  | Aykut Er & Egeberk Özberk  |  
+| Final Project Report and Demo Video  | Creating and uploading a video to the YouTube where the software developed will be shown in a demo format.  | Aykut Er & Egeberk Özberk  |  
+| Project Presentation Preparation  | Presentation slide designing and scripting the presentation flow.  | Aykut Er & Egeberk Özberk  |  
 
 ### 2.4 System Operation  
 
