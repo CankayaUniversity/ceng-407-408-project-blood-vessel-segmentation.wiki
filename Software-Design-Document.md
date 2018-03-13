@@ -217,6 +217,9 @@ Figure 2.3.1 displays classes used in this system. GUI, master class here, is re
 ![](https://docs.google.com/spreadsheets/d/1kJOmNYJofFFXbi9gotfkLZhBQBwGwg3NO11mQf3VygI/edit?usp=sharing)  
 
 **Figure 2.3.2 Gantt chart of Work Plan**  
+  
+Above Gantt chart shown in figure 2.3.2 represents our whole development plan of the project. Plan mostly includes testing since this project is medical software thus it needs to be flawless. This is the main reason that why every implementation steps has its own testing steps afterwards. Descriptions for the work packages and their assignees are presented in below table. We decided that we can obtain best results if we distribute the workload evenly. Some steps are made up of sub-steps and they can be distributed among us.  
+  
 
 ### 2.4 System Operation  
 
