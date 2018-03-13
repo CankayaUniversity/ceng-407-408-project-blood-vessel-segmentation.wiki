@@ -1,5 +1,5 @@
 # Table of Contents
-## 1.	INTRODUCTION  
+## 1.	[INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Test-Plan#1-introduction)  
 	
 **1.1**	Version Control	  
 
@@ -9,7 +9,7 @@
 	
 **1.4**	Terminology  
 	
-## 2.	FEATURES TO BE TESTED  
+## 2.	[FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Test-Plan#2features-to-be-tested-1)  
 	
 **2.1**	Graphical User Interface (GUI)  
 	
@@ -17,13 +17,13 @@
 	
 **2.3**	Emboli Detection Process (EDP)  
 
-## 3.	ITEM PASS/FAIL CRITERIA  
+## 3.	[ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Test-Plan#3item-passfail-criteria-1)  
 	
 **3.1**	Exit Criteria  
 	
-## 4.	REFERENCES  
+## 4.	[REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Test-Plan#4references-1)  
 	
-## 5.	TEST DESIGN SPECIFICATIONS  
+## 5.	[TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Test-Plan#5test-design-specifications-1)  
 	
 **5.1**	Graphical User Interface (GUI)  
 	
@@ -63,7 +63,7 @@
 	
 **5.3.2** Test Cases  
 	
-## 6.	Detailed Test Cases  
+## 6.	[DETAILED TEST CASES](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Test-Plan#6detailed-test-cases-1)  
 	
 **6.1**	GUI.UPLIMG_BTN.01  
 	
