@@ -32,8 +32,10 @@
 
 **2.3.2.1** Options Menu	  
 
-**2.3.2.2** Find Congestion	  
-
+**2.3.2.2** Find Congestion  
+  
+**2.3.3** Project Plan  
+  
 **2.4** System Operation	   
 
 ## 3. [USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-project-blood-vessel-segmentation/wiki/Software-Design-Document#3-use-case-realizations-1) 	  
@@ -209,6 +211,12 @@ Figure 2.3.1 displays classes used in this system. GUI, master class here, is re
 **Post Conditions:** Feedback mechanism starts.  
 
 **Priority:** High.  
+  
+### 2.3.3 Project Plan  
+  
+![](https://docs.google.com/spreadsheets/d/1kJOmNYJofFFXbi9gotfkLZhBQBwGwg3NO11mQf3VygI/edit?usp=sharing)  
+  
+ **Figure 2.3.2 Gantt chart of Work Plan **  
 
 ### 2.4 System Operation  
 
