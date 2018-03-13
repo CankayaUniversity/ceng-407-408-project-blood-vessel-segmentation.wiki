@@ -143,7 +143,8 @@ Image processing algorithms and methods that software needs will be implemented 
 
 ### 1.4 Overview of the Document  
 
-This section provides information about the contents of the rest of the document as follows: Section 2 describes the problem and details the design of this project along with the class architecture. Section 3 displays and explains the block diagram of the system, which is designed according to use cases in SRS document.
+This section provides information about the contents of the rest of the document as follows: Section 2 describes the problem and details the design of this project along with the class architecture. Section 3 displays and explains the block diagram of the system, which is designed according to use cases in SRS document.  
+
 ### 1.5 Motivation  
 
 We are a group of senior students in computer engineering department who are interested in image processing. As a group, in this project we aimed to help the doctors in the treatment of the patients. Since we do not have knowledge about medical science, we received help from an ophthalmologist working in this area and we read the documents about this topic to find out the diseases in the eye. In order to find out where the illnesses in the eye are, we have been working on image processing and we have searched how to use Matlab to develop the necessary processes for this topic.
@@ -213,7 +214,7 @@ Figure 2.3.1 displays classes used in this system. GUI, master class here, is re
 **Priority:** High.  
   
 ### 2.3.3 Project Plan  
-[](https://docs.google.com/spreadsheets/d/1kJOmNYJofFFXbi9gotfkLZhBQBwGwg3NO11mQf3VygI/edit?usp=sharing)  
+![]()  
 
 **Figure 2.3.2 Gantt chart of Work Plan**  
   
