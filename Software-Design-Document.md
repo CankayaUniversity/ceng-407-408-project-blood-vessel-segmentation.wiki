@@ -214,7 +214,7 @@ Figure 2.3.1 displays classes used in this system. GUI, master class here, is re
 **Priority:** High.  
   
 ### 2.3.3 Project Plan  
-![]()  
+![](https://drive.google.com/uc?id=166uRA-7uSJ1vhNoKaa4pxzFycBizJocx)  
 
 **Figure 2.3.2 Gantt chart of Work Plan**  
   
