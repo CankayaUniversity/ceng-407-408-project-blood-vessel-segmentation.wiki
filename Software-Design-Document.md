@@ -214,7 +214,7 @@ Figure 2.3.1 displays classes used in this system. GUI, master class here, is re
   
 ### 2.3.3 Project Plan  
 
-![](https://docs.google.com/spreadsheets/d/1kJOmNYJofFFXbi9gotfkLZhBQBwGwg3NO11mQf3VygI/edit?usp=sharing)  
+ ![](https://docs.google.com/spreadsheets/d/1kJOmNYJofFFXbi9gotfkLZhBQBwGwg3NO11mQf3VygI/edit?usp=sharing)  
 
 **Figure 2.3.2 Gantt chart of Work Plan**  
   
